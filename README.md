@@ -1,0 +1,1 @@
+bare bone STM32F401xx compiles with arm-none-eabi can be flashed with a generic USB to ttl 

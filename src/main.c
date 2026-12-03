@@ -1,14 +1,14 @@
 #include "stm32f4xx.h"
 
-/* Needed when linking with --specs=nosys.specs and no OS */
+
 void _exit(int status) {
     (void)status;
-    while (1);  /* Loop forever */
+    while (1);  
 }
 
 void delay(volatile uint32_t count) {
     while (count--) {
-        __asm__("nop");  /* Keeps the loop from being optimized away */
+        __asm__("nop"); 
     }
 }
 
