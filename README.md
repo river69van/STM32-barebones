@@ -23,7 +23,7 @@ batch file param:
     build.bat flash -p COM5       
     build.bat flash -p COM5 -b 57600
 
-checker.sh to verivy the compiled files note that the build script a build folder will appear and the compiled fiels will reside inside 
+checker.sh to verivy the compiled files note that the build script a build folder will appear and the compiled fiels will reside inside.
 
 
 
