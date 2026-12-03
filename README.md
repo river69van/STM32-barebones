@@ -14,7 +14,7 @@ The included `main.c` blinks the LED on **PC13**.
 bash file param:
 
     baud = 115200
-    prot = /dev/ttyUSB0
+    port = /dev/ttyUSB0
 
 batch file param:
 
