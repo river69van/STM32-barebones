@@ -12,8 +12,9 @@ The included `main.c` blinks the LED on **PC13**.
 - [`stm32flash`](https://sourceforge.net/projects/stm32flash/) for uploading
 
 bash file param:
-baud = 115200
-prot = /dev/ttyUSB0
+
+    baud = 115200
+    prot = /dev/ttyUSB0
 
 batch file param:
 
